@@ -3,29 +3,28 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { X } from "lucide-react";
-import { track } from "@/lib/analytics";
-
-const STORAGE_KEY = "nulfinity_cookie_consent";
+import { track, CONSENT_KEY } from "@/lib/analytics";
 
 export function CookieBanner() {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
     try {
-      if (!localStorage.getItem(STORAGE_KEY)) setVisible(true);
+      if (!localStorage.getItem(CONSENT_KEY)) setVisible(true);
     } catch {
       setVisible(true);
     }
   }, []);
 
   function accept() {
-    try { localStorage.setItem(STORAGE_KEY, "accepted"); } catch {}
+    try { localStorage.setItem(CONSENT_KEY, "accepted"); } catch {}
+    window.dispatchEvent(new Event("cookieConsentAccepted"));
     track.clickCTA("Accept Cookies", "cookie_banner");
     setVisible(false);
   }
 
   function decline() {
-    try { localStorage.setItem(STORAGE_KEY, "declined"); } catch {}
+    try { localStorage.setItem(CONSENT_KEY, "declined"); } catch {}
     track.clickCTA("Decline Cookies", "cookie_banner");
     setVisible(false);
   }

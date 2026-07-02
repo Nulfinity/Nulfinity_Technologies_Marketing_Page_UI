@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   allowedDevOrigins: ['192.168.7.27', '192.168.7.*'],
+  devIndicators: false,
   turbopack: {
     root: process.cwd(),
   },
@@ -11,8 +12,10 @@ const nextConfig: NextConfig = {
     deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
   },
-  // Optimize caching
+  // Optimize caching — only in production. In dev, Turbopack chunk names are
+  // stable, so immutable caching serves stale chunks and breaks HMR.
   headers: async () => {
+    if (process.env.NODE_ENV !== "production") return [];
     return [
       {
         source: '/:all*(svg|jpg|jpeg|png|ico|webp|avif)',

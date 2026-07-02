@@ -11,7 +11,7 @@ export default function NotFound() {
         <div className="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-6">
           <FileSearch className="text-blue-600" size={32} />
         </div>
-        <p className="text-sm font-semibold text-blue-600 uppercase tracking-wider mb-3">404 — Page Not Found</p>
+        <p className="text-sm font-semibold text-blue-600 uppercase tracking-wider mb-3">404, Page Not Found</p>
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
           This page doesn&apos;t exist
         </h1>

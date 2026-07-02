@@ -2,7 +2,6 @@ import Link from "next/link";
 import { GlowCard } from "@/components/ui/glow-card";
 import { PageHero } from "@/components/sections/page-hero";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { CalendlyButton } from "@/components/ui/calendly-button";
 import { makeMetadata } from "@/lib/seo";
 
 export const metadata = makeMetadata({
@@ -18,7 +17,7 @@ export default function AboutPage() {
         eyebrow="About Nulfinity"
         title="We build enterprise AI systems that make critical operations faster, safer, and smarter."
         description="Nulfinity was founded to bridge the gap between AI potential and enterprise-grade execution."
-        actions={<CalendlyButton>Talk to Our Team</CalendlyButton>}
+        actions={<a href="mailto:info@nulfinity.com" className="px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors">Talk to Our Team</a>}
       />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
         <section>
@@ -41,9 +40,9 @@ export default function AboutPage() {
         <section className="bg-blue-600 rounded-2xl p-10 text-center text-white">
           <h2 className="text-2xl font-bold mb-4">Ready to transform your document workflows?</h2>
           <p className="text-blue-100 mb-6 max-w-2xl mx-auto">We are currently onboarding our first enterprise partners across India and Southeast Asia. Get early access and shape the product with us.</p>
-          <CalendlyButton className="px-6 py-3 bg-white text-blue-600 font-semibold rounded-lg hover:bg-gray-100 transition-colors">
-            Book a Demo
-          </CalendlyButton>
+          <a href="mailto:info@nulfinity.com" className="px-6 py-3 bg-white text-blue-600 font-semibold rounded-lg hover:bg-gray-100 transition-colors">
+            Contact Us
+          </a>
         </section>
       </div>
     </div>

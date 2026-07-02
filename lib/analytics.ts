@@ -1,4 +1,5 @@
 export const GA_ID = "G-ZEF1TP2F4M";
+export const CONSENT_KEY = "nulfinity_cookie_consent";
 
 declare global {
   interface Window {
@@ -41,7 +42,7 @@ export const track = {
     gtagEvent({ action: "blog_view", category: "Content", label: slug }),
 
   clickCTA: (text: string, location: string) =>
-    gtagEvent({ action: "cta_click", category: "Engagement", label: `${text} — ${location}` }),
+    gtagEvent({ action: "cta_click", category: "Engagement", label: `${text}, ${location}` }),
 
   scrollDepth: (pct: number) =>
     gtagEvent({ action: "scroll_depth", category: "Engagement", label: `${pct}%`, value: pct }),

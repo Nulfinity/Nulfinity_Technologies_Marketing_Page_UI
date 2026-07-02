@@ -5,9 +5,8 @@ import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
 import { orgSchema, webSiteSchema } from "@/lib/seo";
 import { CookieBanner } from "@/components/ui/cookie-banner";
-import { CalendlyBadge } from "@/components/ui/calendly-badge";
 import { GoogleAnalytics } from "@/components/analytics/google-analytics";
-import Script from "next/script";
+import { MicrosoftClarity } from "@/components/analytics/microsoft-clarity";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -57,7 +56,6 @@ export default function RootLayout({
       <head>
         <link rel="preconnect" href="https://www.googletagmanager.com" />
         <link rel="preconnect" href="https://www.clarity.ms" />
-        <link rel="dns-prefetch" href="https://calendly.com" />
       </head>
       <body className="min-h-full flex flex-col">
         <Navbar />
@@ -72,14 +70,8 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteSchema()) }}
         />
-        <CalendlyBadge />
         <GoogleAnalytics />
-        {/* Microsoft Clarity - lazy loaded after page load */}
-        <Script
-          id="microsoft-clarity"
-          src="https://www.clarity.ms/tag/wwlivcvv1p"
-          strategy="lazyOnload"
-        />
+        <MicrosoftClarity />
       </body>
     </html>
   );

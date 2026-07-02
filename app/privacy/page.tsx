@@ -3,7 +3,7 @@ import { makeMetadata } from "@/lib/seo";
 
 export const metadata = makeMetadata({
   title: "Privacy Policy | Nulfinity",
-  description: "Nulfinity Privacy Policy — how we collect, use, and protect your personal data in compliance with GDPR and applicable data protection laws.",
+  description: "Nulfinity Privacy Policy, how we collect, use, and protect your personal data in compliance with GDPR and applicable data protection laws.",
   path: "/privacy",
 });
 
@@ -41,8 +41,8 @@ export default function PrivacyPage() {
             <p className="text-gray-600 leading-relaxed mb-3">We collect the following categories of personal data:</p>
             <ul className="space-y-2">
               {[
-                ["Contact & Account Data", "Name, work email, company name, phone number — collected when you book a demo, contact us, or create an account."],
-                ["Usage Data", "Pages visited, features used, session duration, IP address, browser and device type — collected automatically via cookies and analytics tools."],
+                ["Contact & Account Data", "Name, work email, company name, phone number, collected when you book a demo, contact us, or create an account."],
+                ["Usage Data", "Pages visited, features used, session duration, IP address, browser and device type, collected automatically via cookies and analytics tools."],
                 ["Document Data", "Documents you upload to the platform for processing. These are processed to deliver the service and are not used for any other purpose."],
                 ["Communications", "Content of emails or messages you send to us."],
               ].map(([title, desc]) => (
@@ -114,7 +114,7 @@ export default function PrivacyPage() {
               {[
                 "Cloud infrastructure providers (AWS) for hosting and document processing",
                 "Analytics providers (anonymised, aggregated data only)",
-                "Calendly, for demo scheduling — subject to their own privacy policy",
+                "Calendly, for demo scheduling, subject to their own privacy policy",
                 "Legal authorities, if required by applicable law",
               ].map((item) => (
                 <li key={item} className="flex items-start gap-3">
@@ -141,7 +141,7 @@ export default function PrivacyPage() {
                 "Request correction of inaccurate data",
                 "Request deletion of your data (right to erasure)",
                 "Object to or restrict processing",
-                "Data portability — receive your data in a structured, machine-readable format",
+                "Data portability, receive your data in a structured, machine-readable format",
                 "Withdraw consent at any time (where processing is based on consent)",
               ].map((item) => (
                 <li key={item} className="flex items-start gap-3">

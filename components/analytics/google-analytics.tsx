@@ -2,8 +2,8 @@
 
 import Script from "next/script";
 import { usePathname, useSearchParams } from "next/navigation";
-import { useEffect, useRef, Suspense } from "react";
-import { GA_ID, pageview, track } from "@/lib/analytics";
+import { useEffect, useRef, useState, Suspense } from "react";
+import { GA_ID, pageview, track, CONSENT_KEY } from "@/lib/analytics";
 
 function RouteTracker() {
   const pathname = usePathname();
@@ -45,6 +45,23 @@ function ScrollDepthTracker() {
 }
 
 export function GoogleAnalytics() {
+  const [consented, setConsented] = useState(false);
+
+  useEffect(() => {
+    try {
+      if (localStorage.getItem(CONSENT_KEY) === "accepted") {
+        setConsented(true);
+        return;
+      }
+    } catch {}
+
+    const handler = () => setConsented(true);
+    window.addEventListener("cookieConsentAccepted", handler);
+    return () => window.removeEventListener("cookieConsentAccepted", handler);
+  }, []);
+
+  if (!consented) return null;
+
   return (
     <>
       <Script

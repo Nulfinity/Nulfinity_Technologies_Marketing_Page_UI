@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { makeMetadata } from "@/lib/seo";
 import { ArrowRight, Building2, Heart, Truck } from "lucide-react";
-import { CalendlyButton } from "@/components/ui/calendly-button";
 
 export const metadata = makeMetadata({
   title: "Case Studies & Use Cases | Nulfinity",
@@ -17,7 +16,7 @@ const useCases = [
     problem:
       "AP teams processing hundreds of invoices manually every week face data entry bottlenecks, approval delays, and costly errors that compound at month-end.",
     howNulfinity:
-      "Nulfinity extracts every invoice field — vendor, amounts, line items, due dates — matches against POs, and routes to your ERP automatically. Your AP team only handles exceptions.",
+      "Nulfinity extracts every invoice field, vendor, amounts, line items, due dates, matches against POs, and routes to your ERP automatically. Your AP team only handles exceptions.",
     outcomes: [
       "Reduce invoice processing time from days to hours",
       "Near-zero manual data entry across the AP function",
@@ -33,7 +32,7 @@ const useCases = [
     problem:
       "Claims teams deal with high document volumes, strict accuracy requirements, and significant revenue loss from rejection due to manual data entry errors.",
     howNulfinity:
-      "Nulfinity captures all claim fields, validates against your business rules, and routes exceptions for human review — on a HIPAA-aligned private deployment with no data leaving your environment.",
+      "Nulfinity captures all claim fields, validates against your business rules, and routes exceptions for human review, on a HIPAA-aligned private deployment with no data leaving your environment.",
     outcomes: [
       "Faster claims turnaround and lower rejection rates",
       "Secure, private cloud deployment for sensitive patient data",
@@ -65,14 +64,14 @@ export default function CaseStudiesPage() {
     <div className="bg-white">
       {/* Header */}
       <section className="bg-gradient-to-br from-blue-50 via-white to-indigo-50 border-b border-gray-100 py-16 md:py-20">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <span className="inline-block px-3 py-1 bg-blue-100 text-blue-700 text-xs font-semibold rounded-full uppercase tracking-wider mb-4">
             Use Cases
           </span>
-          <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+          <h1 className="text-3xl md:text-5xl font-bold text-gray-900 tracking-tight max-w-4xl">
             What Nulfinity Can Do for Your Industry
           </h1>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+          <p className="mt-5 max-w-3xl text-lg text-gray-600">
             We are currently onboarding our first enterprise partners. These use cases illustrate how Nulfinity applies to document-heavy workflows across Finance, Healthcare, and Logistics.
           </p>
         </div>
@@ -80,7 +79,7 @@ export default function CaseStudiesPage() {
 
       {/* Use Cases */}
       <section className="py-16 bg-white">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           {useCases.map((uc, i) => (
             <div key={i} className="bg-white border border-gray-200 rounded-2xl p-8 hover:shadow-md transition-shadow">
               <div className="flex items-center gap-3 mb-2">
@@ -129,12 +128,12 @@ export default function CaseStudiesPage() {
             Become One of Our First Case Studies
           </h2>
           <p className="text-blue-100 mb-8">
-            We are actively onboarding early enterprise partners. Book a demo and we will process a sample of your actual documents — showing you exactly what automated extraction looks like before any commitment.
+            We are actively onboarding early enterprise partners. Book a demo and we will process a sample of your actual documents, showing you exactly what automated extraction looks like before any commitment.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <CalendlyButton className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white text-blue-600 font-semibold rounded-lg hover:bg-gray-100 transition-colors">
-              Book a Free Demo <ArrowRight size={16} />
-            </CalendlyButton>
+            <a href="mailto:info@nulfinity.com" className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white text-blue-600 font-semibold rounded-lg hover:bg-gray-100 transition-colors">
+              Contact Us <ArrowRight size={16} />
+            </a>
           </div>
         </div>
       </section>

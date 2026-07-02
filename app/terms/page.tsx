@@ -3,7 +3,7 @@ import { makeMetadata } from "@/lib/seo";
 
 export const metadata = makeMetadata({
   title: "Terms of Service | Nulfinity",
-  description: "Nulfinity Terms of Service — legal terms and conditions for using our intelligent document processing platform.",
+  description: "Nulfinity Terms of Service, legal terms and conditions for using our intelligent document processing platform.",
   path: "/terms",
 });
 

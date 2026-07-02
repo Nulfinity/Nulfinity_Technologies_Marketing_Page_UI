@@ -1,19 +1,18 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { Mail, Phone } from "lucide-react";
-import { CalendlyButton } from "@/components/ui/calendly-button";
 import { track } from "@/lib/analytics";
 
 export function Footer() {
   return (
     <footer className="bg-gray-900 text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid md:grid-cols-5 gap-8 mb-12">
-          <div className="md:col-span-2">
+        <div className="grid grid-cols-2 md:grid-cols-5 gap-8 mb-12">
+          <div className="col-span-2 md:col-span-2">
             <div className="mb-4">
-              <Image src="/NULFINITY.svg" alt="Nulfinity" width={330} height={78} />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/NULFINITY.svg" alt="Nulfinity" className="w-52 h-auto" />
             </div>
             <p className="text-gray-400 mb-4 text-sm leading-relaxed">
               Intelligent Document Processing for the Modern Enterprise. Extract, classify, validate, and route 50+ document types with AI-powered accuracy.
@@ -24,9 +23,9 @@ export function Footer() {
           <div>
             <h4 className="font-semibold mb-4 text-sm uppercase tracking-wider text-gray-300">Product</h4>
             <ul className="space-y-2 text-sm text-gray-400">
-              <li><Link href="/services" onClick={() => track.clickCTA("Platform Features", "footer")} className="hover:text-white transition-colors">Platform Features</Link></li>
-              <li><Link href="/services/intelligent-document-processing" onClick={() => track.clickCTA("IDP Solution", "footer")} className="hover:text-white transition-colors">IDP Solution</Link></li>
-              <li><Link href="/services" onClick={() => track.clickCTA("Integrations", "footer")} className="hover:text-white transition-colors">Integrations</Link></li>
+              <li><Link href="/what-is-intelligent-document-processing" onClick={() => track.clickCTA("Platform Features", "footer")} className="hover:text-white transition-colors">Platform Features</Link></li>
+              <li><Link href="/ai-document-processing" onClick={() => track.clickCTA("IDP Solution", "footer")} className="hover:text-white transition-colors">IDP Solution</Link></li>
+              <li><Link href="/automated-document-processing" onClick={() => track.clickCTA("Integrations", "footer")} className="hover:text-white transition-colors">Integrations</Link></li>
               <li><Link href="/about" onClick={() => track.clickCTA("Security", "footer")} className="hover:text-white transition-colors">Security</Link></li>
             </ul>
           </div>

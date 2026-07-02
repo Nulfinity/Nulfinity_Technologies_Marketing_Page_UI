@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { Check, ArrowRight, Mail, Zap, Scissors, FileText, Brain, Download, ArrowDown } from "lucide-react";
 import { FAQAccordion, type FAQItem } from "./faq-accordion";
-import { CalendlyButton } from "@/components/ui/calendly-button";
 import { track } from "@/lib/analytics";
 import { productSchema } from "@/lib/seo";
 
@@ -101,25 +100,25 @@ export function SeoLandingPage({ data }: { data: SeoPageData }) {
 
       {/* HERO */}
       <section className="bg-gradient-to-br from-blue-50 via-white to-indigo-50 border-b border-gray-100 py-16 md:py-24">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <span className="inline-block px-3 py-1 bg-blue-100 text-blue-700 text-xs font-semibold rounded-full uppercase tracking-wider mb-4">
             {data.hero.badge}
           </span>
           <h1 className="text-3xl md:text-5xl font-bold text-gray-900 tracking-tight mb-6 leading-tight">
             {data.hero.h1}
           </h1>
-          <p className="text-lg text-gray-600 max-w-3xl mx-auto mb-8 leading-relaxed">
+          <p className="text-lg text-gray-600 max-w-3xl mb-8 leading-relaxed">
             {data.hero.intro}
           </p>
-          <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <CalendlyButton source="seo_hero" className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors">
-              Book a Free Demo <ArrowRight size={16} />
-            </CalendlyButton>
+          <div className="flex flex-col sm:flex-row gap-3">
+            <a href="mailto:info@nulfinity.com" className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors">
+              Contact Us <ArrowRight size={16} />
+            </a>
           </div>
           {data.hero.stats && (
-            <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto border-t border-gray-200 pt-8">
+            <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl border-t border-gray-200 pt-8">
               {data.hero.stats.map((s, i) => (
-                <div key={i} className="text-center">
+                <div key={i}>
                   <p className="text-2xl font-bold text-blue-600">{s.value}</p>
                   <p className="text-xs text-gray-500 mt-1">{s.label}</p>
                 </div>
@@ -282,12 +281,12 @@ export function SeoLandingPage({ data }: { data: SeoPageData }) {
           <h2 className="text-2xl md:text-3xl font-bold text-white mb-4">{data.cta.heading}</h2>
           <p className="text-blue-100 mb-8 leading-relaxed">{data.cta.body}</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <CalendlyButton source="seo_cta" className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white text-blue-600 font-semibold rounded-lg hover:bg-gray-100 transition-colors">
-              Book a Free Demo <ArrowRight size={16} />
-            </CalendlyButton>
+            <a href="mailto:info@nulfinity.com" className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white text-blue-600 font-semibold rounded-lg hover:bg-gray-100 transition-colors">
+              Contact Us <ArrowRight size={16} />
+            </a>
           </div>
           <p className="mt-6 text-blue-200 text-sm">
-            Also explore: <Link href="/services" onClick={() => track.clickCTA("Platform", "seo_landing_footer")} className="underline hover:text-white">Platform</Link>
+            Also explore: <Link href="/ai-document-processing" onClick={() => track.clickCTA("Platform", "seo_landing_footer")} className="underline hover:text-white">Platform</Link>
           </p>
         </div>
       </section>

@@ -3,7 +3,7 @@ import { makeMetadata } from "@/lib/seo";
 
 export const metadata = makeMetadata({
   title: "Cookie Policy | Nulfinity",
-  description: "Nulfinity Cookie Policy — how we use cookies and similar technologies on our platform.",
+  description: "Nulfinity Cookie Policy, how we use cookies and similar technologies on our platform.",
   path: "/cookies",
 });
 
