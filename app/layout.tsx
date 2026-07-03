@@ -26,11 +26,11 @@ export const metadata: Metadata = {
   title: "Nulfinity | Intelligent Document Processing & AI Automation",
   description:
     "Nulfinity automates document workflows with AI-powered OCR, data extraction, and validation. Process invoices, KYC, contracts, and more in seconds.",
-  metadataBase: new URL("https://www.nulfinity.com"),
+  metadataBase: new URL("https://nulfinity-eight.vercel.app"),
   openGraph: {
     title: "Nulfinity | Intelligent Document Processing & AI Automation",
     description: "AI-powered OCR and data extraction for enterprise document workflows.",
-    url: "https://www.nulfinity.com",
+    url: "https://nulfinity-eight.vercel.app",
     siteName: "Nulfinity",
     type: "website",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Nulfinity" }],
