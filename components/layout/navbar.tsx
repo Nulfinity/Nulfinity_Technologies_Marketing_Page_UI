@@ -28,7 +28,7 @@ export function Navbar() {
         <div className="flex items-center justify-between h-16">
           <Link href="/" aria-label="Nulfinity home">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/NULFINITY.svg" alt="Nulfinity" className="w-[134px] md:w-[154px] h-auto" />
+            <img src="/NULFINITY.svg" alt="Nulfinity" className="w-[268.8px] md:w-[308.92px] h-auto" />
           </Link>
 
           <nav className="hidden md:flex items-center gap-1">

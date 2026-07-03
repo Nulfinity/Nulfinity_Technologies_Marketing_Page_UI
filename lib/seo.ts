@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-const baseUrl = "https://www.nulfinity.com";
+const baseUrl = "https://nulfinity-eight.vercel.app";
 
 export function makeMetadata({
   title,
