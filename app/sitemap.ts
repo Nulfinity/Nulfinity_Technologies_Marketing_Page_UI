@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { blogContent } from "@/lib/data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://www.nulfinity.com";
+  const base = "https://nulfinity-eight.vercel.app";
   const now = new Date();
 
   const routes = [

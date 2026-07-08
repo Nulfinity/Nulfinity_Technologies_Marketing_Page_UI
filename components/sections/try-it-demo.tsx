@@ -139,8 +139,8 @@ export function TryItDemo() {
             <span
               className="pointer-events-none absolute left-0 right-0 h-px z-10"
               style={{
-                background: "linear-gradient(to right, transparent, #3b82f6, #60a5fa, #3b82f6, transparent)",
-                boxShadow: "0 0 8px 3px rgba(96,165,250,0.6)",
+                background: "linear-gradient(to right, transparent, #1a8dff, #49a4fd, #1a8dff, transparent)",
+                boxShadow: "0 0 8px 3px rgba(73,164,253,0.6)",
                 animation: "scanLine 2.6s linear infinite",
               }}
             />

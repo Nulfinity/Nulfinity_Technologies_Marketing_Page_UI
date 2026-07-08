@@ -14,7 +14,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/", "/_next/"],
       },
     ],
-    sitemap: "https://www.nulfinity.com/sitemap.xml",
-    host: "https://www.nulfinity.com",
+    sitemap: "https://nulfinity-eight.vercel.app/sitemap.xml",
+    host: "https://nulfinity-eight.vercel.app",
   };
 }

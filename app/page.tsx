@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { MessageCircle, ArrowRight, Zap, Shield, Globe, TrendingUp, Users, FileText, Building2, Heart, Truck, Scale, Calculator, Star, Quote, Phone, MapPin, Receipt, User, ShoppingCart, FilePen, CreditCard, Landmark, BarChart2, Wrench, Upload, ScanLine, Tag, Brain, Eye, Download, BookOpen, FileBarChart, GraduationCap, Video, Rocket, Bot, Check, X, Play, ChevronDown, ChevronRight, Sparkles } from "lucide-react";
+import { MessageCircle, ArrowRight, ArrowUpRight, Zap, Shield, Globe, TrendingUp, Users, FileText, Building2, Heart, Truck, Scale, Calculator, Star, Quote, Phone, MapPin, Receipt, User, ShoppingCart, FilePen, CreditCard, Landmark, BarChart2, Wrench, Upload, ScanLine, Tag, Brain, Eye, Download, BookOpen, FileBarChart, GraduationCap, Video, Rocket, Bot, Check, X, Play, ChevronDown, ChevronRight, Sparkles } from "lucide-react";
 import { ROICalculator } from "@/components/sections/roi-calculator";
 import { TryItDemo } from "@/components/sections/try-it-demo";
 import { makeMetadata, productSchema, breadcrumbSchema } from "@/lib/seo";
@@ -41,9 +41,12 @@ export default function HomePage() {
             <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8 leading-relaxed">
               Automate the transformation of unstructured documents into clean, structured digital data, instantly.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center min-h-[52px]">
-              <a href="mailto:info@nulfinity.com" className="flex items-center gap-2 px-7 py-3.5 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors">
+            <div className="flex flex-row flex-nowrap justify-center items-center gap-3 sm:gap-4 min-h-[52px] overflow-x-auto px-2 sm:px-0">
+              <a href="mailto:info@nulfinity.com" className="flex shrink-0 items-center gap-2 px-5 sm:px-7 py-3.5 bg-blue-600 text-white text-sm sm:text-base font-semibold rounded-lg hover:bg-blue-700 transition-colors whitespace-nowrap">
                 <MessageCircle size={17} /> Contact Us
+              </a>
+              <a href="https://idp.nulfinity.com" target="_blank" rel="noopener noreferrer" className="flex shrink-0 items-center gap-2 px-5 sm:px-7 py-3.5 bg-[#fd5544] text-white text-sm sm:text-base font-semibold rounded-lg border border-[#fd5544] hover:bg-[#e64b3c] transition-colors whitespace-nowrap">
+                <ArrowUpRight size={17} /> Try our IDP live
               </a>
             </div>
 
@@ -197,7 +200,7 @@ export default function HomePage() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src="/NULFINITY.svg" alt="Nulfinity" className="w-32 h-auto" />
                 {/* Scanner sweep line */}
-                <div className="absolute left-0 right-0 h-px pointer-events-none" style={{ background: 'linear-gradient(to right, transparent, #3b82f6, #60a5fa, #3b82f6, transparent)', boxShadow: '0 0 8px 3px rgba(96,165,250,0.7)', animation: 'scanLine 2s linear infinite' }} />
+                <div className="absolute left-0 right-0 h-px pointer-events-none" style={{ background: 'linear-gradient(to right, transparent, #1a8dff, #49a4fd, #1a8dff, transparent)', boxShadow: '0 0 8px 3px rgba(73,164,253,0.7)', animation: 'scanLine 2s linear infinite' }} />
                 {/* Scanner glow trail */}
                 <div className="absolute left-0 right-0 pointer-events-none" style={{ height: '30px', background: 'linear-gradient(to bottom, rgba(96,165,250,0.12), transparent)', animation: 'scanGlow 2s linear infinite' }} />
               </div>

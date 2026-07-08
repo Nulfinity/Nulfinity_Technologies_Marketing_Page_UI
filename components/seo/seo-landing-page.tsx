@@ -76,10 +76,10 @@ function buildSchema(data: SeoPageData) {
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web",
     description: data.hero.intro,
-    url: "https://www.nulfinity.com",
+    url: "https://nulfinity-eight.vercel.app",
     offers: {
       "@type": "Offer",
-      url: "https://www.nulfinity.com/#pricing",
+      url: "https://nulfinity-eight.vercel.app/#pricing",
     },
   };
 

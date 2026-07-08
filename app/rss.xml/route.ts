@@ -3,7 +3,7 @@ import { blogContent } from "@/lib/data";
 export const dynamic = "force-static";
 
 export async function GET() {
-  const baseUrl = "https://www.nulfinity.com";
+  const baseUrl = "https://nulfinity-eight.vercel.app";
   const currentDate = new Date().toISOString();
 
   const items = Object.entries(blogContent).map(([slug, blog]) => ({
